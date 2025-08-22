@@ -1,0 +1,29 @@
+:root{
+    --scale: 2;
+    --cell-width: calc(var(--scale) * 10px);
+    --cell-height: calc(var(--scale) * 10px);
+    
+}
+body{
+    background-color: hsl(0, 0%, 40%);
+}
+#display{
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    border: 5px black solid;
+}
+.row-divs{
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+    margin-bottom: 2px;
+}
+
+.grid-cell{
+    width: var(--cell-width);
+    height: var(--cell-height);
+    background-color:aqua;
+    transition: all;
+    transition-duration: 50ms;
+}
